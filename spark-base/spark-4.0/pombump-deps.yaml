@@ -5,9 +5,27 @@ patches:
     version: 2.0.3
     scope: import
     type: jar
+  # renovate: datasource=maven depName=io.vertx:vertx-auth-common
+  - groupId: io.vertx
+    artifactId: vertx-auth-common
+    version: 4.5.36
+    scope: runtime
+    type: jar
   # renovate: datasource=maven depName=io.vertx:vertx-core
   - groupId: io.vertx
     artifactId: vertx-core
     version: 4.5.36
-    scope: import
-    type: pom
+    scope: runtime
+    type: jar
+  # renovate: datasource=maven depName=io.vertx:vertx-web-client
+  - groupId: io.vertx
+    artifactId: vertx-web-client
+    version: 4.5.36
+    scope: runtime
+    type: jar
+  # renovate: datasource=maven depName=io.vertx:vertx-web-common
+  - groupId: io.vertx
+    artifactId: vertx-web-common
+    version: 4.5.36
+    scope: runtime
+    type: jar

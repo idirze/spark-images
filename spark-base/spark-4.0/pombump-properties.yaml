@@ -23,9 +23,6 @@ properties:
   - property: commons-lang3.version
     # renovate: datasource=maven depName=org.apache.commons:commons-lang3 versioning=maven
     value: "3.18.0"
-  - property: hadoop.version
-    # renovate: datasource=maven depName=org.apache.hadoop:hadoop-common versioning=maven
-    value: "3.4.3"
   - property: fasterxml.jackson.version
     # renovate: datasource=maven depName=com.fasterxml.jackson.core:jackson-databind versioning=maven
     value: "2.18.11"
